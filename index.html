@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Studio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Arial:wght@200..700&display=swap');
+
+    * {
+      font-family: Arial, Helvetica, sans-serif;
+      box-sizing: border-box;
+      margin: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    nav {
+      background-color: brown;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: yellow;
+      text-shadow: 3px 3px 5px white;
+    }
+
+    header {
+      background-image: url('cabecero.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    #caja-central {
+      text-align: center;
+    }
+    header h1 {
+      color: yellow;
+      font-size: 3em;
+      text-shadow: 3px 3px 5px black;
+    }
+
+   
+    section {
+      padding: 20px;
+      font-size: 1em;
+      color: black;
+    }
+
+    #contenedor-quienes {
+      display: flex;
+      
+    }
+    #contenedor-quienes #izqu {
+      width: 50%;
+    }
+    #contenedor-quienes #der {
+      text-align: center;
+      width: 50%;
+    }
+    #contenedor-quienes #der img {
+      width: 80%;
+    }
+    #contenedor-obras .obra {
+      color: brown;
+      text-align: center;
+    }
+    
+    section#quienes-somos  {
+      padding: 20px;
+    }
+
+    section#obras {
+      padding: 20px;
+      background-color: antiquewhite;
+      padding: 40px 20px;
+    }
+
+  .titulo-obras {
+  color: brown;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contenedor-obras {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.obra {
+  width: 300px;
+  text-align: center;
+  padding: 20px;
+  background-color: antiquewhite;
+}
+
+
+.obra img {
+  width: 100%;
+}
+
+.obra p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: brown;
+  font-size: 1.2em;
+}
+
+.caja-inferior {
+  flex: 1 1 30%;
+  min-width: 200px;
+  margin: 10px;
+}
+
+
+
+footer{
+  background-color: gray;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+footer #caja-superior {
+  width: 100%;
+  text-align: center;
+  border-bottom: 2px solid white;
+  padding: 10px;
+}
+footer #caja-inferior{
+  width: 33%;
+  padding: 10px;
+}
+
+footer a:hover {
+  color: yellow;
+  text-decoration: underline;
+}
+
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Quienes somos</a>
+    <a href="#">Obras</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <header>
+    <div id="caja-central">
+      <h1>3D Studio</h1>
+      <h2>Estudio de arquitectura con tecnología 3d</h2>
+    </div>
+  </header>
+
+  <section id="quienes-somos">
+    <h1 class="titulo">
+      Quienes somos
+
+    </h1>
+    <div id="contenedor-quienes">
+      <div id="izqu">
+           <h1>Un equipo multidisciplinar 
+            y profesional
+          </h1>
+
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Atque itaque cupiditate debitis perferendis! Odit, deleniti. Sapiente dignissimos amet, aliquid labore ex, voluptates quod cumque molestias nobis omnis et eum? Eveniet. Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio perspiciatis doloremque corrupti voluptatibus labore nobis qui nulla consequuntur? Accusamus tenetur doloremque deleniti enim sit eius illum quo, maxime laboriosam ducimus!
+
+            </p>
+    </div>
+    <div id="der">
+          <img src="../3D_Studio/arquitectos body.webp" alt="Nuestro equipo">
+    </div>
+
+     
+  </section>
+
+  <section id="obras">
+  <h1 class="titulo-obras">Obras</h1>
+  <div class="contenedor-obras">
+    <div class="obra">
+      <img src="../3D_Studio/body obras.webp" alt="">
+      <p><strong>Sevilla</strong></p>
+    </div>
+    <div class="obra">
+      <img src="../3D_Studio/body obras.webp" alt="">
+      <p><strong>Madrid</strong></p>
+    </div>
+    <div class="obra">
+      <img src="../3D_Studio/body obras.webp" alt="">
+      <p><strong>Barcelona</strong></p>
+    </div>
+    <div class="obra">
+      <img src="../3D_Studio/body obras.webp" alt="">
+      <p><strong>Asturias</strong></p>
+    </div>
+    <div class="obra">
+      <img src="../3D_Studio/body obras.webp" alt="">
+      <p><strong>Cádiz</strong></p>
+    </div>
+    <div class="obra">
+      <img src="../3D_Studio/body obras.webp" alt="">
+      <p><strong>Valencia</strong></p>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+   <p id="caja-superior">Contacte con nosotros. Trabajamos los 365 días del año</p>
+  </div>
+
+  <div class="caja-inferior">
+      <h2>Enlaces</h2>
+      <p><a href="#">Facebook</a></p>
+      <p><a href="#">Twitter</a></p>
+      <p><a href="#">Instagram</a></p>
+    </div>
+
+    <div class="caja-inferior">
+      <h2>Estamos en</h2>
+      <p>Avda. Los Institutos s/n</p>
+      <p>13600 Alcázar de San Juan</p>
+    </div>
+
+    <div class="caja-inferior">
+      <h2>Email</h2>
+      <p>3dstudio@gmail.com</p>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
